@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Photo & Video Editor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <h1>MediaEdit Pro</h1>
+            </div>
+            <div class="header-controls">
+                <button id="themeToggle" class="theme-toggle" title="Toggle Theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <div class="color-picker-container">
+                    <label for="colorPicker">Theme Color:</label>
+                    <input type="color" id="colorPicker" value="#00d4ff" title="Pick theme color">
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Panel: Upload & Preview -->
+            <aside class="left-panel">
+                <div class="panel-section">
+                    <h2>Upload Media</h2>
+                    <div class="upload-area" id="uploadArea">
+                        <div class="upload-icon">📁</div>
+                        <p>Drag & drop or click to upload</p>
+                        <small>Images: JPG, PNG, GIF, BMP, WebP | Videos: MP4, AVI, MOV, MKV</small>
+                    </div>
+                    <input type="file" id="fileInput" accept="image/*,video/*" hidden>
+                </div>
+
+                <div class="panel-section">
+                    <h2>Preview</h2>
+                    <div class="preview-area" id="previewArea">
+                        <div class="no-media">No media loaded</div>
+                    </div>
+                    <div class="media-info" id="mediaInfo"></div>
+                </div>
+            </aside>
+
+            <!-- Center Panel: Editor -->
+            <section class="center-panel">
+                <div class="editor-header">
+                    <h2>Filters & Adjustments</h2>
+                    <div class="editor-actions">
+                        <button id="resetBtn" class="btn btn-secondary">Reset All</button>
+                        <button id="downloadBtn" class="btn btn-primary" disabled>Download</button>
+                    </div>
+                </div>
+
+                <div class="filters-container" id="filtersContainer">
+                    <div class="loading">Loading filters...</div>
+                </div>
+            </section>
+
+            <!-- Right Panel: Statistics -->
+            <aside class="right-panel">
+                <div class="panel-section">
+                    <h2>Statistics</h2>
+                    <div class="stats" id="statsContainer">
+                        <div class="stat-item">
+                            <span class="stat-label">File Size:</span>
+                            <span class="stat-value">-</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Dimensions:</span>
+                            <span class="stat-value">-</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Format:</span>
+                            <span class="stat-value">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h2>Presets</h2>
+                    <div class="presets" id="presetsContainer">
+                        <button class="preset-btn" data-preset="vibrant">Vibrant</button>
+                        <button class="preset-btn" data-preset="warm">Warm</button>
+                        <button class="preset-btn" data-preset="cool">Cool</button>
+                        <button class="preset-btn" data-preset="bw">Black & White</button>
+                        <button class="preset-btn" data-preset="vintage">Vintage</button>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h2>History</h2>
+                    <div class="history" id="historyContainer">
+                        <div class="no-history">No changes yet</div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 MediaEdit Pro | Professional Photo & Video Editor</p>
+            <div class="status-indicator" id="statusIndicator">
+                <span class="status-dot"></span>
+                <span id="statusText">Ready</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/filters.js"></script>
+    <script src="js/editor.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

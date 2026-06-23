@@ -1,0 +1,94 @@
+{
+  "name": "mediaedit-pro",
+  "version": "1.0.0",
+  "description": "Professional Photo & Video Editor with Dynamic Theming",
+  "author": "Your Name",
+  "license": "Proprietary",
+  "keywords": [
+    "photo-editor",
+    "video-editor",
+    "image-processing",
+    "filter",
+    "theme"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "scripts": {
+    "backend": "cd backend && python app.py",
+    "frontend": "cd frontend && python -m http.server 8000",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "structure": {
+    "backend": {
+      "framework": "Flask",
+      "python_version": "3.8+",
+      "main_file": "backend/app.py",
+      "entry_point": "python app.py"
+    },
+    "frontend": {
+      "type": "Vanilla JavaScript",
+      "html_file": "frontend/index.html",
+      "architecture": "Modular (config, theme, filters, editor, main)",
+      "styles": "CSS3 with CSS Variables for dynamic theming"
+    }
+  },
+  "features": {
+    "image_filters": [
+      "brightness",
+      "contrast",
+      "saturation",
+      "blur",
+      "grayscale",
+      "sepia",
+      "edge_enhance",
+      "smooth",
+      "hue_rotate",
+      "invert"
+    ],
+    "video_filters": [
+      "brightness",
+      "contrast",
+      "saturation",
+      "grayscale",
+      "blur",
+      "resize"
+    ],
+    "presets": [
+      "vibrant",
+      "warm",
+      "cool",
+      "bw",
+      "vintage"
+    ],
+    "theme_colors": [
+      "cyan",
+      "magenta",
+      "purple",
+      "yellow",
+      "orange",
+      "green"
+    ],
+    "modes": [
+      "dark",
+      "light"
+    ]
+  },
+  "api": {
+    "base_url": "http://localhost:5000/api",
+    "endpoints": {
+      "health": "GET /api/health",
+      "filters": "GET /api/filters",
+      "upload": "POST /api/upload",
+      "process_image": "POST /api/process/image",
+      "process_video": "POST /api/process/video",
+      "download": "GET /api/download/<filename>"
+    }
+  },
+  "keyboard_shortcuts": {
+    "reset_filters": "Ctrl+Z",
+    "download": "Ctrl+S",
+    "toggle_theme": "Ctrl+Shift+T"
+  }
+}

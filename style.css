@@ -1,0 +1,18 @@
+nav {
+    background-color: blue;
+}
+
+button {
+    color: black;
+    background-color: yellow;
+}
+
+div {
+    margin: 0;
+    padding: 0;
+    margin-left: 300px;
+}
+
+#input {
+    margin-left: 10px;
+}
